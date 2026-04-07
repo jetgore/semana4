@@ -1,0 +1,6 @@
+const users = [
+  { id: 1, username: "admin", password: "1234" },
+  { id: 2, username: "user", password: "abcd" }
+];
+
+module.exports = users;
